@@ -5,5 +5,7 @@
 return [
     '_preview_error' => [['code', '_format'], ['_controller' => 'error_controller::preview', '_format' => 'html'], ['code' => '\\d+'], [['variable', '.', '[^/]++', '_format', true], ['variable', '/', '\\d+', 'code', true], ['text', '/_error']], [], [], []],
     'app_woc' => [[], ['_controller' => 'App\\Controller\\WocController::index'], [], [['text', '/woc']], [], [], []],
+    'news_show' => [['id'], ['_controller' => 'App\\Controller\\WocController::show'], [], [['variable', '/', '[^/]++', 'id', true], ['text', '/woc/news']], [], [], []],
     'App\Controller\WocController::index' => [[], ['_controller' => 'App\\Controller\\WocController::index'], [], [['text', '/woc']], [], [], []],
+    'App\Controller\WocController::show' => [['id'], ['_controller' => 'App\\Controller\\WocController::show'], [], [['variable', '/', '[^/]++', 'id', true], ['text', '/woc/news']], [], [], []],
 ];

@@ -42,12 +42,14 @@ h2, h3, h4, h5, h6, .eTitle, .block_title{color:#900606;}
 .block_content ul{margin:0;padding:0 0 0 15px;}
 .block_content ul li{list-style:url('/images/bg-inlink.gif');}
 .eTitle{background:url('/images/bg-title.png') repeat-y; padding:4px 0 7px 4px !important;}
+h1{margin: 0; padding 0;}
 h2{margin:0; padding:10px 0;}
 h3{margin:0; padding:15px 0 5px 0;}
 hr{background:#900606; border:0;}
 .hr{background:#900606; width:100%; height:1px; margin:15px 0;}
 
 #content{padding-right:230px; padding-left:75px;}
+.content{padding-right:230px; padding-left:75px;}
 #content_one_col{padding-right:20px; padding-left:75px;}
 #right{float:right; width:200px;}
 

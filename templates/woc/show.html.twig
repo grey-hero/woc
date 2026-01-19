@@ -1,0 +1,30 @@
+{% block stylesheets %}
+<link rel="stylesheet" href="{{ asset('css/styles.css') }}">
+{% endblock %}
+
+{% extends 'base.html.twig' %}
+
+{% block title %}Приветствие{% endblock %}
+
+{% block body %}
+
+
+    <div id="view"><!--/U1AHEADER1Z-->
+ <!-- <middle> -->
+
+<div class="content">
+<div class="container mt-4">
+    <h1>{{ news.title }}</h1>
+    <p><strong>Дата:</strong> {{ news.createdAt|date('d.m.Y H:i') }}</p>
+    <div>{{ news.content|raw }}</div>
+    
+    <a href="{{ path('app_woc') }}" class="btn btn-secondary mt-3">← Назад к списку</a>
+</div>
+    </div>
+<br><br><br><br><br><br>
+<br><br><br><br><br><br>
+<br><br><br><br><br><br>
+<br><br><br><br><br><br>
+ </div>
+{% endblock %}
+
